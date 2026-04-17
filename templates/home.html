@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Virtual Eye - Life Guard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</head>
+<body>
+    <nav>
+        <h2>VIRTUAL EYE.</h2>
+        <a href="/">Home</a>
+        <a href="/intro">About</a>
+        <a href="/upload">Get Started</a>
+    </nav>
+
+    <div class="hero">
+        <h1>Welcome to Virtual Eye.</h1>
+        <p>Life Guard for Swimming Pools to Detect Active Drowning.</p>
+        <a href="/upload">Get Started</a>
+    </div>
+
+    <div class="about">
+        <h2>About The Underwater Safety System</h2>
+        <p>Virtual Eye is an AI-powered drowning detection system that monitors 
+        swimming pools in real-time using YOLOv5 object detection.</p>
+        <p>The system detects three states: Drowning, Swimming, and Out of Water,
+        and alerts lifeguards immediately when drowning is detected.</p>
+    </div>
+</body>
+</html>
